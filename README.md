@@ -102,23 +102,23 @@ mvn test
 ### Captura — pruebas unitarias corriendo
 
 
-![tests](Images/image4.png)
-
+![image4.png](images/image4.png)
 ---
 
 ### Capturas — endpoints en el navegador
 
 **Archivo estático `/index.html`**
 
-![tests](Images/image1.png)
+![image1.png](images/image1.png)
 
 **Servicio REST `/hello?name=Pedro`**
 
-![tests](Images/image2.png)
+
+![image2.png](images/image2.png)
 
 **Servicio REST `/pi`**
 
-![tests](Images/image3.png)
+![image3.png](images/image3.png)
 
 ---
 
